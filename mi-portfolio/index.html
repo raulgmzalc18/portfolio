@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio personal de Raúl Iglesias - Desarrollador web">
+  <title>Raúl Gómez | Portfolio</title>
+
+  <!-- CSS y Google Fonts -->
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script type="text/javascript">
+      (function(){
+        emailjs.init("UIyhWlabx91PeExB-"); // Sustituye TU_USER_ID por tu ID de usuario EmailJS
+      })();
+    </script>
+
+</head>
+<body>
+
+  
+  <!-- ===== NAVBAR DESKTOP ===== -->
+<nav class="navbar-desktop">
+  <div class="logo">Raúl Gómez</div>
+  <ul class="nav-links-desktop">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#habilidades">Habilidades</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#educacion">Educación</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <div class="nav-actions">
+  
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+      <i class="fas fa-moon"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== NAV LATERAL (solo móvil) ===== -->
+<header class="mobile-header">
+  <!-- Botón hamburguesa -->
+  <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <!-- Menú lateral -->
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <h2>Raúl Gómez</h2>
+      <button id="close-menu" class="close-btn" aria-label="Cerrar menú">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#educacion">Educación</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Cambiar tema">
+      <i class="fas fa-moon"></i>
+    </button>
+  </aside>
+
+  <div id="overlay" class="overlay"></div>
+</header>
+
+
+
+
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- INICIO -->
+<section id="inicio" class="seccion inicio">
+  <div class="contenido-inicio">
+    <img src="assets/img/foto-perfil.jpg" alt="Foto de Raúl Gómez" class="foto-perfil fade-in">
+    <h2 class="slide-left fade-in"><span>Hola, soy Raúl Gómez</span></h2>
+    <p class="subtitulo slide-right fade-in">Junior Full Stack Developer, con muchas ganas de aprender y desarrollarme, explorando nuevas tecnologías y construyendo aplicaciones web y móviles que sean prácticas, intuitivas y visualmente atractivas. Siempre buscando mejorar mis habilidades y aportar soluciones útiles en cada proyecto.</p>
+
+    <!-- Redes profesionales -->
+    <div class="redes-inicio-contenedor fade-in">
+      <div class="red-social zoom-in">
+        <a href="https://www.linkedin.com/in/raul-gomez-alcaraz-53944121b/" target="_blank">
+          <img src="assets/img/linkedin.svg" alt="LinkedIn">
+          <span>LinkedIn</span>
+        </a>
+      </div>
+      <div class="red-social zoom-in">
+        <a href="https://github.com/raulgmzalc18" target="_blank">
+          <img src="assets/img/github.svg" alt="GitHub">
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades" class="seccion">
+  <h2 class="slide-left fade-in">Habilidades</h2>
+
+  <h3 class="slide-left fade-in">Habilidades Técnicas</h3>
+  <div class="habilidades-contenedor">
+    <div class="habilidad zoom-in"><img src="assets/img/html5.svg" alt="HTML5"><span>HTML</span></div>
+    <div class="habilidad zoom-in"><img src="assets/img/css3.svg" alt="CSS3"><span>CSS</span></div>
+    <div class="habilidad zoom-in"><img src="assets/img/javascript.svg" alt="JavaScript"><span>JavaScript</span></div>
+    <div class="habilidad zoom-in"><img src="assets/img/java.svg" alt="Java"><span>Java</span></div>
+    <div class="habilidad zoom-in"><img src="assets/img/Android Studio.svg" alt="Android Studio"><span>Android Studio</span></div>
+    <div class="habilidad zoom-in"><img src="assets/img/GitHub.svg" alt="GitHub"><span>GitHub</span></div>
+    <div class="habilidad zoom-in"><img src="assets/img/MySQL.svg" alt="SQL"><span>MySQL</span></div>
+  </div>
+
+  <h3 class="slide-left fade-in">Habilidades Blandas</h3>
+  <div class="softskills-contenedor">
+    <div class="softskill zoom-in">Trabajo en equipo</div>
+    <div class="softskill zoom-in">Creativo</div>
+    <div class="softskill zoom-in">Comunicación</div>
+    <div class="softskill zoom-in">Resolución de problemas</div>
+    <div class="softskill zoom-in">Organización</div>
+    <div class="softskill zoom-in">Aprendizaje rápido</div>
+  </div>
+</section>
+
+
+   <!-- EXPERIENCIA -->
+<section id="experiencia" class="seccion">
+  <h2 class="slide-left fade-in">Experiencia</h2>
+
+  <div class="experiencia-item zoom-in">
+    <h3>Technical Support Specialist - BORAK DESARROLLO</h3>
+    
+    <ul>Septiembre 2024 - Actual
+      <li>Responsable de análisis y diseño funcional (UX/UI)</li>
+      <li>Ejecución de pruebas de Software (QA)</li>
+      <li>Optimización y consulta de BBDD SQL</li>
+      <li>Soporte técnico a usuarios</li>
+    </ul>
+  </div>
+
+  <div class="experiencia-item zoom-in">
+    <h3>Full-Stack Developer - GOMEZ GROUP METERING</h3>
+    <ul>Marzo 2024 - Junio 2024
+      <li>Mantenimiento de aplicaciones web y móviles</li>
+      <li>Ejecución de pruebas de Software (QA)</li>
+      <li>Gestión de repositorios en GitHub y Sourcetree</li>
+      <li>Reuniones diarias con metodologías ágiles (Scrum)</li>
+    </ul>
+  </div>
+
+  <div class="experiencia-item zoom-in">
+    <h3>Dependiente - DÉCIMAS</h3>
+    <ul>Abril 2022 - Septiembre 2024
+      <li>Atención al cliente y asesoramiento</li>
+      <li>Gestión caja, control stock y organización</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EDUCACIÓN -->
+<section id="educacion" class="seccion">
+  <h2 class="slide-left fade-in">Educación</h2>
+
+  <h3 class="slide-left fade-in">Formación</h3>
+  <div class="formacion-contenedor">
+    <div class="formacion-item zoom-in">
+      <h4>Grado Superior Desarrollo de Aplicaciones Multiplataforma</h4>
+      <ul>IES Federica Montseny, Fuenlabrada <br> 2022 - 2024</ul>
+      
+    </div>
+    <div class="formacion-item zoom-in">
+      <h4>Bachillerato</h4>
+      <ul>Colegio Liceo San Pablo, Leganés <br> 2019 - 2021</ul>
+    </div>
+  </div>
+
+ <h3 class="slide-left fade-in">Certificaciones</h3>
+
+<div class="certificacion-item zoom-in">
+  <h4>SQL Essentials</h4>
+  <img class="zoomable" src="assets/img/CURSO SQL.jpg" alt="Certificado SQL">
+</div>
+
+<div class="certificacion-item zoom-in">
+  <h4>Agile Development & Scrum</h4>
+  <img class="zoomable" src="assets/img/CURSO SCRUM.jpg" alt="Certificado Scrum">
+</div>
+
+<!-- Lightbox (se agrega una sola vez) -->
+<div id="lightbox" class="lightbox">
+  <img id="lightbox-img">
+</div>
+
+
+
+  <h3 class="slide-left fade-in">Idiomas</h3>
+  <div class="idiomas-contenedor">
+    <div class="idioma zoom-in"><span>Español</span><div class="nivel">Nativo</div></div>
+    <div class="idioma zoom-in"><span>Inglés</span><div class="nivel">Intermedio</div></div>
+  </div>
+</section>
+
+   <!-- CONTACTO -->
+<section id="contacto" class="seccion">
+  <h2 class="slide-left fade-in">Contacto</h2>
+  <div class="contacto-contenedor">
+    <form id="contacto-form" class="contacto-form zoom-in">
+      <input type="text" name="from_name" placeholder="Tu nombre" required>
+      <input type="email" name="from_email" placeholder="Tu email" required>
+      <textarea name="message" rows="5" placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <div class="contacto-info zoom-in">
+      <p>O escríbeme directamente a:</p>
+      <a href="mailto:raulitogo1203@gmail.com">raulitogo1203@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="zoom-in">
+  <p>© 2025 Raúl Gómez</p>
+</footer>
+
+
+  <script src="script.js"></script>
+
+
+<!-- EmailJS -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  emailjs.init("UIyhWlabx91PeExB-"); // Tu user ID
+
+  const contactoForm = document.getElementById("contacto-form");
+
+  if (!contactoForm) {
+    console.error("❌ No se encontró el formulario con id 'contacto-form'");
+    return;
+  }
+
+  contactoForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+    console.log("Intentando enviar formulario...", contactoForm);
+
+    emailjs.sendForm("service_pa3bz8r", "template_l07ztxp", contactoForm)
+      .then(() => {
+        console.log("✅ Enviado correctamente");
+        alert("Mensaje enviado correctamente ✅");
+        contactoForm.reset();
+      })
+      .catch((error) => {
+        console.error("❌ Error en envío:", error);
+        alert("Error al enviar el mensaje ❌. Revisa la consola.");
+      });
+  });
+});
+</script>
+
+<script>
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const zoomableImages = document.querySelectorAll(".zoomable");
+
+  zoomableImages.forEach(img => {
+    img.addEventListener("click", () => {
+      lightbox.style.display = "flex";
+      lightboxImg.src = img.src;
+    });
+  });
+
+  lightbox.addEventListener("click", () => {
+    lightbox.style.display = "none";
+  });
+</script>
+
+
+</body>
+</html>

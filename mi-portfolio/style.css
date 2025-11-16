@@ -1,0 +1,365 @@
+/* =========================== */
+/*       RESET Y GENERAL       */
+/* =========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =========================== */
+/*          HEADER             */
+/* =========================== */
+.navbar-desktop, .mobile-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-desktop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo { font-size: 1.4rem; font-weight: bold; color: #0078ff; }
+
+.nav-links-desktop {
+  list-style: none; /* quita los puntos */
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links-desktop a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.nav-links-desktop a:hover { color: #0078ff; }
+
+.nav-actions { display: flex; align-items: center; gap: 1rem; }
+
+/* Botón modo tema */
+.theme-toggle {
+  background: none;
+  border: none;
+  color: #0078ff;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* =========================== */
+/*       MOBILE SIDEBAR        */
+/* =========================== */
+/* ===== BOTÓN HAMBURGUESA ===== */
+.menu-toggle {
+  position: fixed;
+  top: 1.2rem;
+  left: 1.2rem;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #0078ff;
+  cursor: pointer;
+  z-index: 1001;
+  padding: 0.5rem;       /* margen interno para que no esté pegado */
+  border-radius: 5px;    /* opcional, un poquito de redondeo */
+}
+
+/* Hover para el botón hamburguesa */
+.menu-toggle:hover {
+  background-color: rgba(0, 120, 255, 0.1);
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: #fff;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: left 0.3s ease;
+  z-index: 2000;
+}
+
+.sidebar.show { left: 0; }
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.sidebar h2 { font-size: 1.6rem; font-weight: 600; color: #0078ff; }
+
+.close-btn { font-size: 1.5rem; cursor: pointer; color: #0078ff; background: none; border: none; }
+
+/* ===== MENÚ LATERAL ===== */
+.sidebar .nav-links {
+  list-style: none; /* elimina los puntos */
+  padding: 0;
+  margin: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.sidebar .nav-links a { text-decoration: none; color: #333; font-size: 1.1rem; }
+
+.sidebar .nav-links a:hover { color: #0078ff; }
+
+.overlay {
+  position: fixed;
+  top:0; left:0; width:0; height:100%;
+  background: rgba(0,0,0,0.4);
+  opacity:0;
+  pointer-events:none;
+  transition: opacity 0.3s ease, width 0s 0.3s;
+  z-index: 999;
+}
+
+.overlay.show { width:100%; opacity:1; pointer-events: all; transition: opacity 0.3s; }
+
+/* =========================== */
+/*         SECCIONES           */
+/* =========================== */
+.seccion {
+  padding: 4rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.seccion h2 { font-size: 2rem; color: #0078ff; margin-bottom: 1rem; }
+.seccion h3 { margin: 2.5rem 0 1rem; }
+
+/* =========================== */
+/*        INICIO               */
+/* =========================== */
+.inicio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 90vh;
+  background-color: #f0f4ff;
+  padding: 2rem;
+}
+
+.foto-perfil {
+  width: 160px; height:160px; border-radius:50%; object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 3px solid #0078ff;
+}
+
+.inicio h2 span { color: #0078ff; }
+
+.subtitulo { color: #555; font-size: 1.1rem; }
+
+.redes-inicio-contenedor {
+  display: flex; justify-content: center; gap: 1rem; margin-top: 2rem;
+}
+
+.red-social {
+  background-color: #f0f4ff;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 120px;
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+  cursor: pointer;
+}
+
+.red-social a { display:flex; flex-direction:column; align-items:center; text-decoration:none; color:#333; }
+
+.red-social img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+
+.red-social span {
+  display: block;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333; /* texto en modo claro */
+}
+
+.red-social:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+  background-color: #e0ebff;
+}
+
+/* =========================== */
+/* HABILIDADES TÉCNICAS Y BLANDAS */
+/* =========================== */
+.habilidades-contenedor, .softskills-contenedor {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 3rem;
+}
+
+.habilidad, .softskill {
+  background-color:#f0f4ff; padding:1rem 1.5rem; border-radius:10px;
+  text-align:center; min-width:120px; font-weight:600;
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.habilidad img { width:50px; height:50px; margin:0 auto 0.5rem; transition: transform 0.3s; }
+
+/* Nombre de habilidades siempre blanco */
+.habilidad span {
+  display: block;
+  font-weight: 600;
+  margin-top: 0.3rem;
+}
+
+
+.habilidad:hover, .softskill:hover { transform: translateY(-5px) scale(1.02); background-color:#e0ebff; box-shadow: 0 12px 25px rgba(0,0,0,0.2); }
+.habilidad:hover img { transform: scale(1.2); }
+
+/* =========================== */
+/* EXPERIENCIA, FORMACIÓN, CERTIFICACIONES, IDIOMAS */
+/* =========================== */
+.experiencia-item, .formacion-item, .certificacion-item, .idioma {
+  margin-bottom: 2rem;
+  text-align: center;
+  background-color: #f0f4ff;
+  padding:1rem 1.5rem;
+  border-radius:10px;
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.experiencia-item h3, .formacion-item h4, .certificacion-item h4, .idioma span { color: #0078ff; margin-bottom: 0.5rem; }
+
+.experiencia-item span, .formacion-item span, .idioma .nivel, .certificacion-item span { color:#555; font-size:1rem; }
+
+.experiencia-item ul { list-style-type: disc; padding-left: 1.5rem; text-align: left; }
+
+.certificacion-item img {
+  width:100%; max-width:400px;
+  border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+
+/* =========================== */
+/* LIGHTBOX PARA CERTIFICADOS  */
+/* =========================== */
+.lightbox {
+  display:none; position:fixed; top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.8);
+  justify-content:center; align-items:center;
+  z-index:9999;
+}
+
+.lightbox img { max-width:90%; max-height:90%; border-radius:10px; }
+
+/* =========================== */
+/* CONTACTO FORMULARIO         */
+/* =========================== */
+.contacto-contenedor { display:flex; flex-direction:column; align-items:center; gap:2rem; max-width:600px; margin:0 auto; }
+
+.contacto-form { display:flex; flex-direction:column; gap:1rem; width:100%; }
+
+.contacto-form input, .contacto-form textarea {
+  padding:0.8rem 1rem; border:2px solid #ccc; border-radius:8px; font-size:1rem;
+}
+
+.contacto-form input:focus, .contacto-form textarea:focus { border-color:#0078ff; outline:none; }
+
+.contacto-form button {
+  padding:0.8rem 1.5rem; background-color:#0078ff; color:#fff; border:none; border-radius:8px; font-weight:600; cursor:pointer; transition: background 0.3s, transform 0.2s;
+}
+
+.contacto-form button:hover { background-color:#005fcc; transform:translateY(-3px); }
+
+.contacto-info a { color:#0078ff; text-decoration:none; transition:0.3s; }
+
+.contacto-info a:hover { color:#005fcc; }
+
+/* =========================== */
+/* ANIMACIONES GENERAL          */
+/* =========================== */
+.fade-in { opacity:0; transform:translateY(20px); transition:0.5s; }
+.slide-left { transform:translateX(-30px); }
+.slide-right { transform:translateX(30px); }
+.zoom-in { opacity:0; transform:scale(0.8); transition:0.5s; }
+.fade-in.active, .slide-left.active, .slide-right.active, .zoom-in.active { opacity:1; transform:translateX(0) scale(1); }
+
+/* =========================== */
+/* FOOTER                       */
+/* =========================== */
+footer { text-align:center; margin:2rem 0 1rem; padding:1rem 0; background-color:#f8f8f8; color:#333; font-size:0.95rem; border-top:1px solid #ddd; }
+
+/* =========================== */
+/* RESPONSIVE                    */
+/* =========================== */
+@media(max-width:900px){ .navbar-desktop{ display:none; } .mobile-header{ display:block; } }
+@media(min-width:901px){ .mobile-header{ display:none; } }
+
+/* =========================== */
+/* MODO OSCURO                   */
+/* =========================== */
+body.dark-mode {
+  background-color:#121212; color:#ccc;
+}
+
+body.dark-mode header, body.dark-mode .sidebar { background-color:#1e1e1e; }
+body.dark-mode .nav-links a, body.dark-mode .sidebar .nav-links a { color:#ddd; }
+body.dark-mode .nav-links a:hover, body.dark-mode .sidebar .nav-links a:hover { color:#66aaff; }
+body.dark-mode .btn-cv { background-color:#1e90ff; }
+body.dark-mode .habilidad, body.dark-mode .softskill, body.dark-mode .experiencia-item, body.dark-mode .formacion-item, body.dark-mode .certificacion-item, body.dark-mode .idioma { background-color:#2a2a2a; color:#ccc; }
+body.dark-mode body.dark-mode .softskill, body.dark-mode .experiencia-item h3, body.dark-mode .formacion-item h4, body.dark-mode .certificacion-item h4, body.dark-mode .idioma span { color:#1e90ff; }
+body.dark-mode .habilidad img { filter:brightness(1.2); }
+
+/* Modo noche para sección de inicio */
+body.dark-mode .inicio {
+  background-color: #121212; /* mismo negro que el resto */
+  color: #fff; /* texto principal en blanco */
+}
+
+/* Subtítulo en blanco */
+body.dark-mode .inicio .subtitulo {
+  color: #fff;
+}
+
+/* Foto de perfil con borde resaltado */
+body.dark-mode .inicio .foto-perfil {
+  border: 3px solid #66aaff; /* borde azul visible en negro */
+}
+
+/* Cajas de redes profesionales en modo noche */
+body.dark-mode .redes-inicio-contenedor .red-social {
+  background-color: #1f1f1f; /* fondo oscuro para las cajas */
+  color: #fff; /* texto blanco */
+}
+
+body.dark-mode .redes-inicio-contenedor .red-social a span {
+  color: #fff; /* texto blanco */
+}
+
+body.dark-mode .redes-inicio-contenedor .red-social a:hover {
+  color: #66aaff;
+}
